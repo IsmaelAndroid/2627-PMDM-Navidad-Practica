@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">PMDM Navidad</string>
+    <string name="saludo">¡Felices fiestas!</string>
+    <string name="hola_nombre">Hola, %1$s. ¡Feliz Navidad!</string>
+    <!-- ✏️ TODO C2.1 y C2.2: añade aquí los strings "deseo" y "regalo_para" -->
+</resources>

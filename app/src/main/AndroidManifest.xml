@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+
+        <!-- La pantalla de entrada: la abre el launcher (otra app), por eso exported="true" -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Pantallas internas: solo las abre nuestra app, por eso exported="false" -->
+        <activity android:name=".calentamiento.CicloActivity" android:exported="false" />
+        <activity android:name=".calentamiento.PostalActivity" android:exported="false" />
+        <activity android:name=".calentamiento.FichaReyActivity" android:exported="false" />
+
+        <!-- ✏️ TODO C3.1: declara aquí BelenActivity  (está en el paquete .calentamiento) -->
+        <!-- ✏️ TODO N2.5: declara aquí N2DetalleActivity  (paquete .nivel2) -->
+        <!-- ✏️ TODO N3.8: declara aquí N3EditarActivity y N3ResultadoActivity  (paquete .nivel3) -->
+    </application>
+
+</manifest>
